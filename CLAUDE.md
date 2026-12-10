@@ -306,7 +306,7 @@ Users can configure in `claude_desktop_config.json` using either the pre-built D
   "mcpServers": {
     "airflow-docs": {
       "command": "docker",
-      "args": ["run", "-i", "--rm", "martoc/mcp-airflow-documentation:latest"]
+      "args": ["run", "-i", "--rm", "ghcr.io/martoc/mcp-airflow-documentation:latest"]
     }
   }
 }
