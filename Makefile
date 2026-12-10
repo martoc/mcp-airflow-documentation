@@ -42,7 +42,7 @@ stats:
 
 # Docker
 docker-pull:
-	docker pull martoc/mcp-airflow-documentation:latest
+	docker pull ghcr.io/martoc/mcp-airflow-documentation:latest
 
 docker-build:
 	docker build -t mcp-airflow-documentation .
@@ -54,10 +54,10 @@ docker-run-http:
 	docker run -p 8000:8000 --rm -e MCP_TRANSPORT=http mcp-airflow-documentation
 
 docker-run-remote:
-	docker run -i --rm martoc/mcp-airflow-documentation:latest
+	docker run -i --rm ghcr.io/martoc/mcp-airflow-documentation:latest
 
 docker-clean:
 	docker rmi mcp-airflow-documentation
 
 docker-clean-remote:
-	docker rmi martoc/mcp-airflow-documentation:latest
+	docker rmi ghcr.io/martoc/mcp-airflow-documentation:latest

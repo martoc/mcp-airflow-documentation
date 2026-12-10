@@ -25,14 +25,14 @@ This MCP server provides unified search across Apache Airflow documentation sour
 
 ```bash
 # Pull the pre-built image
-docker pull martoc/mcp-airflow-documentation:latest
+docker pull ghcr.io/martoc/mcp-airflow-documentation:latest
 
 # Add to Claude Desktop config
 {
   "mcpServers": {
     "airflow-docs": {
       "command": "docker",
-      "args": ["run", "-i", "--rm", "martoc/mcp-airflow-documentation:latest"]
+      "args": ["run", "-i", "--rm", "ghcr.io/martoc/mcp-airflow-documentation:latest"]
     }
   }
 }
@@ -240,7 +240,7 @@ CREATE VIRTUAL TABLE documents_fts USING fts5(
 Pre-built Docker images are available:
 
 ```bash
-docker pull martoc/mcp-airflow-documentation:latest
+docker pull ghcr.io/martoc/mcp-airflow-documentation:latest
 ```
 
 Images are automatically built and published on each release with pre-indexed documentation for immediate use.

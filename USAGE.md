@@ -24,10 +24,10 @@ make index
 
 ```bash
 # Pull the pre-built image
-docker pull martoc/mcp-airflow-documentation:latest
+docker pull ghcr.io/martoc/mcp-airflow-documentation:latest
 
 # Run the server
-docker run -i --rm martoc/mcp-airflow-documentation:latest
+docker run -i --rm ghcr.io/martoc/mcp-airflow-documentation:latest
 ```
 
 **Option 2: Build locally**
@@ -151,7 +151,7 @@ Or using Docker (pre-built image):
   "mcpServers": {
     "airflow-docs": {
       "command": "docker",
-      "args": ["run", "-i", "--rm", "martoc/mcp-airflow-documentation:latest"]
+      "args": ["run", "-i", "--rm", "ghcr.io/martoc/mcp-airflow-documentation:latest"]
     }
   }
 }
